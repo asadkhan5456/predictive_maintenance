@@ -15,7 +15,6 @@ WORKDIR /app
 COPY . .
 
 # Run Git LFS pull to fetch large files
-RUN git lfs pull
 
 # Install Python dependencies
 RUN pip install --upgrade pip && pip install -r requirements.txt
@@ -24,4 +23,7 @@ RUN pip install --upgrade pip && pip install -r requirements.txt
 EXPOSE 8000
 
 # Command to run the FastAPI application using Uvicorn
+# Train the model inside the image (model files are not committed)
+RUN python src/main.py
+
 CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]

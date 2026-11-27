@@ -1,5 +1,9 @@
 # Predictive Maintenance for Turbofan Engines
 
+> **Note:** This is an older learning project and is no longer maintained. The repository is archived (read-only).
+>
+> The trained model is not committed. Create it with `python src/main.py` (writes `model/model.pkl`) before starting the API or running the tests. CI and the Docker build do this automatically.
+
 *An end-to-end predictive maintenance solution harnessing sensor data and machine learning to forecast engine health and optimize maintenance schedules.*
 
 ---

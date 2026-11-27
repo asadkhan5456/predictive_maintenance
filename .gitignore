@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Generated models and stores (rebuild them, do not commit)
+*.pkl
+*.pickle
+*.joblib
+vectorstore/
+chroma.sqlite3
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

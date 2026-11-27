@@ -7,4 +7,5 @@ fastapi
 uvicorn
 pytest
 flake8
-joblibhttpx2
+joblib
+httpx2
